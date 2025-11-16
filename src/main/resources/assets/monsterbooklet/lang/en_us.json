@@ -1,0 +1,43 @@
+{
+  "entity.monsterbooklet.buckethead": "Buckethead",
+  "entity.monsterbooklet.yipper": "Yipper",
+  "entity.monsterbooklet.snipper": "Snipper",
+  "entity.monsterbooklet.glow_mosqo": "Glow Mosqo",
+  "entity.monsterbooklet.inferno": "Inferno",
+  "entity.monsterbooklet.fiend": "Fiend >:)",
+  "entity.monsterbooklet.black_mold": "Black Mold",
+  "block.monsterbooklet.booster_pad" : "Booster Pad",
+  "block.monsterbooklet.black_mold" : "Moldy Dirt",
+  "block.monsterbooklet.short_mold" : "Short Mold",
+
+  "effect.monsterbooklet.sustaining" : "Sustaining",
+  "effect.monsterbooklet.accelerant" : "Accelerant",
+  "effect.monsterbooklet.brazier" : "Brazier",
+  "item.monsterbooklet.steel_hatchet" : "Steel Hatchet",
+  "item.monsterbooklet.yipper_lollypop" : "Yipper Lollipop",
+  "item.monsterbooklet.smouldering_powder" : "Smoulders",
+  "item.monsterbooklet.aromatic_powder" : "Aromatic Powder",
+
+
+  "item.minecraft.potion.effect.accelerant" : "Potion of Accelerant",
+  "item.minecraft.splash_potion.effect.accelerant" : "Splash Potion of Accelerant",
+  "item.minecraft.lingering_potion.effect.accelerant" : "Lingering Potion of Accelerant",
+  "item.minecraft.tipped_arrow.effect.accelerant" : "Arrow of Accelerant",
+
+  "item.minecraft.potion.effect.brazier" : "Potion of Brazier",
+  "item.minecraft.splash_potion.effect.brazier" : "Splash Potion of Brazier",
+  "item.minecraft.lingering_potion.effect.brazier" : "Lingering Potion of Brazier",
+  "item.minecraft.tipped_arrow.effect.brazier" : "Arrow of Brazier",
+
+  "item.monsterbooklet.booster_pad" : "Booster Pad",
+  "item.monsterbooklet.black_mold" : "Moldy Dirt",
+  "item.monsterbooklet.short_mold" : "Short Mold",
+
+  "item.monsterbooklet.buckethead_spawn_egg" : "Buckethead Spawn Egg",
+  "item.monsterbooklet.yipper_spawn_egg" : "Yipper Spawn Egg",
+  "item.monsterbooklet.snipper_spawn_egg" : "Snipper Spawn Egg",
+  "item.monsterbooklet.glow_mosqo_spawn_egg" : "Glow Mosqo Spawn Egg",
+  "item.monsterbooklet.inferno_spawn_egg" : "Inferno Spawn Egg",
+  "item.monsterbooklet.fiend_spawn_egg" : "Fiend Spawn Egg",
+  "item.monsterbooklet.black_mold_spawn_egg" : "Black Mold Spawn Egg"
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "monsterbooklet",
+  "version": "${version}",
+
+  "name": "Monster Booklet",
+  "description": "Adds 6 hostile enemies",
+  "authors": [],
+  "contact": {},
+
+  "license": "MIT",
+  "icon": "assets/monsterbooklet/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "net.atired.monsterbooklet.client.MonsterBookletClient"
+    ],
+    "fabric-datagen": [
+      "net.atired.monsterbooklet.MonsterBookletDataGenerator"
+    ],
+    "main": [
+      "net.atired.monsterbooklet.MonsterBooklet"
+    ]
+  },
+
+      "mixins": [
+        "monsterbooklet.mixins.json"
+      ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+        "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

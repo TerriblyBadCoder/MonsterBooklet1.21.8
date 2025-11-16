@@ -1,0 +1,6 @@
+// 1.21.8	-999999999-01-01T00:00:00	Monster Booklet/minecraft:entity Loot Table
+a13814ab8ed5f2f41a7ccd97d5178aa1e4d1b10d data/monsterbooklet/loot_table/entities/buckethead.json
+d803a0cbb1f585fada0f74df66145ab3ec3da811 data/monsterbooklet/loot_table/entities/fiend.json
+3f17ff95bd75c3d34ec58fd60a4ce1473e2b3815 data/monsterbooklet/loot_table/entities/inferno.json
+50e0a55cdbabb8e8a7d0978b8af31570b785fddd data/monsterbooklet/loot_table/entities/snipper.json
+4d7ac105465db2799c21fd4dcdf0f40e573faaa1 data/monsterbooklet/loot_table/entities/yipper.json

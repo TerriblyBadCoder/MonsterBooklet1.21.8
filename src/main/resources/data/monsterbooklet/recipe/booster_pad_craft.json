@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#":  "minecraft:iron_ingot",
+    "X":  "#minecraft:stone_crafting_materials",
+    "Z":  "monsterbooklet:smouldering_powder"
+  },
+  "pattern": [
+    "###",
+    "XZX",
+    "XXX"
+  ],
+  "result": {
+    "count": 1,
+    "id": "monsterbooklet:booster_pad"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "monsterbooklet:block/booster_pad",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "monsterbooklet:block/booster_pad",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "monsterbooklet:block/booster_pad",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "monsterbooklet:block/booster_pad",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "monsterbooklet:block/booster_pad"
+    },
+    "facing=west": {
+      "model": "monsterbooklet:block/booster_pad",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

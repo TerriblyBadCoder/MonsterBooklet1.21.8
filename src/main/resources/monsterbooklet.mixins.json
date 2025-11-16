@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.atired.monsterbooklet.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MBPlayerEntityMixin"
+  ],
+  "client": [
+    "HeldItemRendererMixin",
+    "MBInGameHudMixin",
+    "MBInventoryScreenMixin",
+    "MBlivingEntityRenderStateMixin",
+    "MBPlayerLivingEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

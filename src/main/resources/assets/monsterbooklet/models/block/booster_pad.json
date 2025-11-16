@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "minecraft:block/furnace_top",
+    "side": "monsterbooklet:block/booster_side",
+    "top": "monsterbooklet:block/booster_front"
+  }
+}
